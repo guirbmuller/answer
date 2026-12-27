@@ -65,6 +65,7 @@ const SearchInput: FC<{ className?: string }> = ({ className }) => {
       </div>
       <FormControl
         type="search"
+        aria-label={t('search.placeholder')}
         placeholder={t('search.placeholder')}
         className="placeholder-search"
         value={searchStr}

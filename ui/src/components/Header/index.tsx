@@ -153,6 +153,7 @@ const Header: FC = () => {
 
         <Nav className="d-block d-lg-none me-2 ms-auto">
           <Button
+            aria-label={t('header.search.placeholder')}
             variant="link"
             onClick={() => {
               setShowMobileSideNav(false);
@@ -169,6 +170,7 @@ const Header: FC = () => {
             <Nav.Item className="me-2 d-block d-xl-none">
               <NavLink
                 to={askUrl}
+                aria-label={t('btns.create')}
                 className="d-block icon-link nav-link text-center">
                 <Icon name="plus-lg" className="lh-1 fs-4" />
               </NavLink>

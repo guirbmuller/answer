@@ -117,7 +117,10 @@ const QuestionList: FC<Props> = ({
             wrapClassName="me-2"
           />
           <Dropdown align="end" onSelect={handleViewMode}>
-            <Dropdown.Toggle variant="outline-secondary" size="sm">
+            <Dropdown.Toggle
+              aria-label={t('view', { keyPrefix: 'btns' })}
+              variant="outline-secondary"
+              size="sm">
               <Icon name={viewType === 'card' ? 'view-stacked' : 'list'} />
             </Dropdown.Toggle>
 
@@ -135,7 +138,7 @@ const QuestionList: FC<Props> = ({
           </Dropdown>
         </div>
       </div>
-      <ListGroup className="rounded-0">
+      <ListGroup as="ul" className="rounded-0">
         {isSkeletonShow ? (
           <QuestionListLoader />
         ) : (
